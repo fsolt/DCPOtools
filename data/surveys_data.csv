@@ -481,15 +481,15 @@ eass2008,,v2,,,,,v1,,weight,icpsr,eass,ICPSR_34607,,,,,,
 eass2010,,v2,,,,,v1,,weight,icpsr,eass,ICPSR_34608,,,,,,
 eass2012,,v2,,,,,v1,,weight,icpsr,eass,ICPSR_36277,,,,,,"Li, Lulu, Kim, Sang-Wook, Iwai, Noriko, and Fu, Yang-Chih. East Asian Social Survey (EASS), Cross-National Survey Data Sets: Network Social Capital in East Asia, 2012. Inter-university Consortium for Political and Social Research [distributor], 2021-10-07. https://doi.org/10.3886/ICPSR36277.v2"
 eass2016,,v2,,,,,v1,,weight,icpsr,eass,ICPSR_38171,,,,,,
-eib2018,,qcountry,,,,2018,,,weight,misc,eib,climate_survey2018,,,,,,
-eib2019,,country,,,,2019,,,wght1,misc,eib,climate_survey2019,,,,,,
-eib2020,,country,,,,2020,,,wght1,misc,eib,climate_survey2020,,,,,,
-eib2021,,country,,,,2021,,,wght1,misc,eib,climate_survey2021,,,,,,
-eib2022,,country,,,,2022,,,weight1,misc,eib,climate_survey2022,,,,,,
-eib2022_afr,,country,,,,2022,,,,misc,eib,climate_survey2022_afr,,,,,,
-eib2023,,country,,,,2023,,,country_weight,misc,eib,climate_survey2023,,,,,,
-eib2023_latam,,country,,,,2023,,,weight1,misc,eib,climate_survey2023_latam,,,,,,
-eib2024,,country,,,,2024,,,weight_in_the_country,misc,eib,climate_survey2024,,,,,,
+eib2018,,qcountry,,,,2018,,,weight,misc,eib,climate_survey2018,,,,,,European Investment Bank. 2018. Climate Survey Edition I: 2018-2019.
+eib2019,,country,,,,2019,,,wght1,misc,eib,climate_survey2019,,,,,,European Investment Bank. 2019. Climate Survey Edition II: 2019-2020.
+eib2020,,country,,,,2020,,,wght1,misc,eib,climate_survey2020,,,,,,European Investment Bank. 2020. Climate Survey Edition III: 2020-2021.
+eib2021,,country,,,,2021,,,wght1,misc,eib,climate_survey2021,,,,,,European Investment Bank. 2021. Climate Survey Edition IV: 2021-2022.
+eib2022,,country,,,,2022,,,weight1,misc,eib,climate_survey2022,,,,,,"European Investment Bank. 2022. Climate Survey Edition V: 2022-2023, EU/USA/China."
+eib2022_afr,,country,,,,2022,,,,misc,eib,climate_survey2022_afr,,,,,,"European Investment Bank. 2022. Climate Survey Edition V: 2022-2023, Africa/Middle East."
+eib2023,,country,,,,2023,,,country_weight,misc,eib,climate_survey2023,,,,,,"European Investment Bank. 2023. Climate Survey Edition VI: 2023-2024, World."
+eib2023_latam,,country,,,,2023,,,weight1,misc,eib,climate_survey2023_latam,,,,,,"European Investment Bank. 2023. Climate Survey Edition VI: 2023-2024, Latin America and the Caribbean."
+eib2024,,country,,,,2024,,,weight_in_the_country,misc,eib,climate_survey2024,,,,,,European Investment Bank. 2024. Climate Survey Edition VII: 2024-2025.
 eb_combo,,nation2,,,,,year,,wnation,gesis,eb,ZA3521,,,,,,
 eb04,,v4,,,"c(""NORTHERN IRELAND""=""Northern Ireland"")",1975,,,,gesis,eb,ZA0988,,,,,,
 eb05,,v4,,,"c(""NORTHERN IRELAND""=""Northern Ireland"")",1975,,,,gesis,eb,ZA0989,,,,,,
@@ -1204,7 +1204,7 @@ pa_w2,,v1003,,"tibble(orig = c(""GERMANY, PAN"", ""GERMANY, CRS"", ""NETHERLANDS
 pew2002,,country,,,,2002,,,weight,pew,global,summer-2002-survey-data,,Pew Research Center (2002). Summer 2002 Survey Data.,,,,Pew Research Center (2002). Summer 2002 Survey Data.
 pew2005_11,,country,,,,2005,,,weight,pew,global,may-2005-survey-data,Pew Global Attitudes 2005 11-COUNTRY DATASET,,,,,
 pew2005_6,,country,,,,2005,,,weight,pew,global,may-2005-survey-data,Pew Global Attitudes 2005 6-COUNTRY DATASET,,,,,
-pew2006,,country,,,,2006,,,weight,pew,global,spring-2006-survey-data,,,,,,
+pew2006,,country,,,,2006,,,weight,pew,global,spring-2006-survey-data,,,,,,Pew Research Center (2006). Spring 2006 Survey Data.
 pew2007,,country,,,,2007,,,weight,pew,global,spring-2007-survey-data,,,,,,Pew Research Center (2007). Spring 2007 Survey Data.
 pew2008,,country,,,,2008,,,weight,pew,global,spring-2008-survey-data,,,,,,Pew Research Center (2008). Spring 2008 Survey Data.
 pew2009_spring,,country,,,,2009,,,weight,pew,global,Spring-2009-Survey-Data,,,,,,Pew Research Center (2009). Fall 2009 Survey Data.
@@ -1223,11 +1223,12 @@ pew2017_fall,,country,,,,2017,,,weight,pew,global,fall-2017-survey-data,,,,,,
 pew2017_us,,United States,,,,2017,,,weight,pew,global,october-2017-u-s-survey-data,,,,,,
 pew2018,,country,,,,2018,,,weight,pew,global,spring-2018-survey-data,,,,,,Pew Research Center (2018). Spring 2018 Survey Data.
 pew2019,,country,,,,2019,,,weight,pew,global,spring-2019-survey-data,,,,,,Pew Research Center (2019). Spring 2019 Survey Data.
-pew2020,,country,,,,2020,,,weight,pew,global,summer-2020-survey-data,,,,,,
-pew2021,,public,,,,2021,,,weight,pew,global,spring-2021-survey-data,,,,,,
+pew2020,,country,,,,2020,,,weight,pew,global,summer-2020-survey-data,,,,,,Pew Research Center (2020). Summer 2020 Survey Data.
+pew2021,,public,,,,2021,,,weight,pew,global,spring-2021-survey-data,,,,,,Pew Research Center (2021). Spring 2021 Survey Data.
 pew2022,,country,,,,2022,,,weight,pew,global,Spring-2022-Survey-Data,,,,,,Pew Research Center (2022). Global Attitudes Spring 2022 Survey Data.
-pew2023,,country,,,,2023,,,weight,pew,global,Spring-2023-Survey-Data-Public,,,,,,
-pew2024,,country,,,,2024,,,weight,pew,global,Spring-2024-Survey-Public,,,,,,
+pew2023,,country,,,,2023,,,weight,pew,global,Spring-2023-Survey-Data-Public,,,,,,Pew Research Center (2023). Spring 2023 Survey Data.
+pew2024,,country,,,,2024,,,weight,pew,global,Spring-2024-Survey-Public,,,,,,Pew Research Center. 2025. “Spring 2024 Survey Data.” doi: 10.58094/dwf6-w702.
+pew2025,,country,,,,2025,,,weight,pew,global,Pew-Research-Center-Global-Attitudes-Spring-2025-Public,,,,,,Pew Research Center (2025). Spring 2025 Global Attitudes Survey.
 pewrel2006_10nat,,country,,,,2006,,,gpwgt,roper,pew,MCPEW2006-10NAT,,,,,,
 pewrel2009_afr,,country,,,,2009,,,weight,pew,religion,tolerance-and-tension-islam-and-christianity-in-sub-saharan-africa,,,,,,Pew Research Center (2010). Tolerance and Tension: Islam and Christianity in Sub-Saharan Africa.
 pewrel2014_latam,,country,,,,2014,,,weight,pew,religion,religion-in-latin-america,,,,,,
@@ -1237,14 +1238,14 @@ pewrel2016_us,,United States,,,,2016,,,weight_w20,pew,religion,american-trends-p
 pewrel2017_us,,United States,,,,2017,,,weight_w30,pew,religion,american-trends-panel-wave-30,,,,,,
 pewrel2017_we,,country,,,,2017,,,weight,pew,religion,western-europe-survey-dataset,,,,,,
 pewrel2020_in,,India,,,,2020,,,weight,pew,religion,India-Full-Public-Dataset-12.15.22,,,,,,
-pewrel2022_sea,,country,,,,2022,,,weight,pew,religion,Pew-South-and-Southeast-Asia-Full-Public-Dataset,,,,,,
+pewrel2022_sea,,country,,,,2022,,,weight,pew,religion,Pew-South-and-Southeast-Asia-Full-Public-Dataset,,,,,,"Evans, Jonathan. 2024. “South and Southeast Asia Survey Dataset.” Pew Research Center. doi: 10.58094/rf31-hd47."
 pewrel2023_ea,,demonym,,,,2023,,,weight,pew,religion,Pew-East-Asian-Societies-Full-Public-Dataset,,,,,,"Evans, Jonathan. 2024. “East Asian Societies Survey Dataset.” Pew Research Center. doi: 10.58094/5jv2-m279"
 pgss,,Poland,,,,,pgssyear,,weight,misc,pgss,pgss,,,,,,"Institute for Social Studies, University of Warsaw, 2019, Polish General Social Survey, 1991-2010 [dataset]"
 pipa200711,,country,,,,2008,,,weight,roper,pipa,MCUMARY2007-11,,,,,,
-pipa2007,,country,,,,2007,,,,misc,pipa,pipa2007,,,,,,
-pipa2009,,country,,,,2009,,,weight,misc,pipa,pipa2009,,,,,,
-pipa200907,,country,,,,2009,,,weight,misc,pipa,pipa200907,,http://hdl.handle.net/1903/10592,,,,
-pipa201007,,country,,,,2010,,,weight,misc,pipa,pipa201007,,http://hdl.handle.net/1903/10746,,,,
+pipa2007,,country,,,,2007,,,,misc,pipa,pipa2007,,http://hdl.handle.net/1903/10589,,,,Program on International Policy Attitudes (PIPA). 2007. Poll Finds Worldwide Agreement That Climate Change is a Threat: Publics Divide Over Whether Costly Steps Are Needed. http://hdl.handle.net/1903/10589
+pipa2009,,country,,,,2009,,,weight,misc,pipa,pipa2009,,http://hdl.handle.net/1903/10697,,,,"Program on International Policy Attitudes (PIPA). 2009. Multi-Country Poll Reveals That Majority of People Want Action on Climate Change, Even if it Entails Costs. http://hdl.handle.net/1903/10697"
+pipa200907,,country,,,,2009,,,weight,misc,pipa,pipa200907,,http://hdl.handle.net/1903/10592,,,,Program on International Policy Attitudes (PIPA). 2009. Publics Want More Government Action on Climate Change: Global Poll. http://hdl.handle.net/1903/10592
+pipa201007,,country,,,,2010,,,weight,misc,pipa,pipa201007,,http://hdl.handle.net/1903/10746,,,,Program on International Policy Attitudes (PIPA) and World Bank. 2010. Public attitudes toward climate change: findings from a multi-country poll. http://hdl.handle.net/1903/10746
 poc_ca2002,,Canada,,,,2002,,,weight,misc,odesi,poc-pn-5769-E-2002,,,,,,
 poc_ca2003,,Canada,,,,2003,,,weight2,misc,odesi,poc-pn-5769-E-2003,,,,,,
 pocbos199801,,Poland,,,,1998,,,weight,roper,pocbos,POCBOS1998-9804,,,,"list(file = file_path, var_names = c(""p35"", ""weight""), var_positions = c(122, 235), var_widths = c(1, 9))",,
@@ -1335,23 +1336,23 @@ svalu2018,,Sweden,,,,2018,,,,misc,snd,svalu2018,,,,,,
 svalu2019,,Sweden,,,,2019,,,,misc,snd,svalu2019,,,,,,
 tat2011,,country,,,,,p1a,,sd_weight1_bc,icpsr,tat,ICPSR_34423,,,,,,
 tcmeg2004,,mcountry,,,,,myear,,,icpsr,tcmeg,ICPSR_32302,,,,,,
-tt_im2008,,country,,,,2008,,,weight2_all,icpsr,tt,ICPSR_26502,,,,,,
-tt_im2009,,p3,,,,2009,,,w_sd_2,icpsr,tt,ICPSR_31801,,,,,,
-tt_im2010,,country,,,,2010,,,sd_weight2_ac,icpsr,tt,ICPSR_33022,,,,,,
-tt_im2011,,country,,,,2011,,,sd_weight2_ac,icpsr,tt,ICPSR_34423,,,,,,
-tt2002,,country,,,"c(""GB""=""United Kingdom"", ""NL""=""Netherlands"")",2002,,,,icpsr,tt,ICPSR_03730,,,,,,
-tt2003,,country,,"tibble(orig=c(1:8) %>% as.character(), dest = c(""France"", ""Germany"", ""Italy"", ""Netherlands"", ""Poland"", ""Portugal"", ""United Kingdom"", ""United States""))",,2003,,,weight,icpsr,tt,ICPSR_03972,,,,"list(file = file_path, var_names = c(""country"", ""var024"", ""weight""), var_positions = c(1, 64, 447), var_widths = c(1, 1, 7))",,
-tt2004,,var001,,,"c(""DEUTSCHLAND""= ""Germany"", ""ESPANA""=""Spain"", ""ITALIA""=""Italy"", ""NEDERLANDS""=""Netherlands"")",2004,,,var135,icpsr,tt,ICPSR_04243,,,,,,
-tt2005,,var001,,"tibble(orig=c(3, 5, 6, 8, 10, 12, 15, 39, 41, 43, 55) %>% as.character(), dest = c(""Germany"", ""Spain"", ""France"", ""Italy"", ""Netherlands"", ""Portugal"", ""United Kingdom"", ""Poland"", ""Slovakia"", ""Turkey"", ""United States""))",,2005,,,var159,icpsr,tt,ICPSR_04605,,,,,,
-tt2006,,var001,,,,2006,,,var102,icpsr,tt,ICPSR_20302,,,,,,
-tt2007,,country,,,,2007,,,weights,icpsr,tt,ICPSR_28187,,,,,,
-tt2008,,country,,,,2008,,,wt_all,icpsr,tt,ICPSR_26501,,,,,,
-tt2009,,country,,,,2009,,,weight_3,icpsr,tt,ICPSR_28462,,,,,,
-tt2010,,country,,,,2010,,,weight_2_ac,icpsr,tt,ICPSR_33021,,,,,,
-tt2011,,country,,,,2011,,,weight_3_ac,icpsr,tt,ICPSR_34422,,,,,,
-tt2012,,country,,,,2012,,,weight_3_ac,icpsr,tt,ICPSR_34715,,,,,,
-tt2013,,country,,,,2013,,,weight_4_ac,icpsr,tt,ICPSR_34973,,,,,,
-tt2014,,country,,,,2014,,,weight_3_ac,icpsr,tt,ICPSR_36138,,,,,,
+tt_im2008,,country,,,,2008,,,weight2_all,icpsr,tt,ICPSR_26502,,,,,,"Wunderlich, Tanja, Ziebarth, Astrid, Gustin, Delancey, Isernia, Pierangelo, Diehl, Claudia, and Martin, Susan. Transatlantic Trends: Immigration, 2008. Inter-university Consortium for Political and Social Research [distributor], 2011-08-16. https://doi.org/10.3886/ICPSR26502.v1"
+tt_im2009,,p3,,,,2009,,,w_sd_2,icpsr,tt,ICPSR_31801,,,,,,"Wunderlich, Tanja, Ziebarth, Astrid, Gustin, Delancey, Isernia, Pierangelo, Diehl, Claudia, and Martin, Susan. Transatlantic Trends: Immigration, 2009. Inter-university Consortium for Political and Social Research [distributor], 2011-09-01. https://doi.org/10.3886/ICPSR31801.v1"
+tt_im2010,,country,,,,2010,,,sd_weight2_ac,icpsr,tt,ICPSR_33022,,,,,,"Wunderlich, Tanja, Ziebarth, Astrid, Gustin, Delancey, Nyiri, Zsolt, Isernia, Pierangelo, Diehl, Claudia, and Martin, Susan. Transatlantic Trends: Immigration, 2010. Inter-university Consortium for Political and Social Research [distributor], 2012-05-16. https://doi.org/10.3886/ICPSR33022.v1"
+tt_im2011,,country,,,,2011,,,sd_weight2_ac,icpsr,tt,ICPSR_34423,,,,,,"Ziebarth, Astrid, Bernstein, Hamutal, Nyiri, Zsolt, Isernia, Pierangelo, Diehl, Claudia, and Martin, Susan. Transatlantic Trends: Immigration, 2011. Inter-university Consortium for Political and Social Research [distributor], 2013-02-04. https://doi.org/10.3886/ICPSR34423.v1"
+tt2002,,country,,,"c(""GB""=""United Kingdom"", ""NL""=""Netherlands"")",2002,,,,icpsr,tt,ICPSR_03730,,,,,,"Chicago Council on Foreign Relations, and The German Marshall Fund of the United States. Worldviews 2002: American and European Public Opinion on Foreign Policy. Ann Arbor, MI: Inter-university Consortium for Political and Social Research [distributor], 2004-11-24. https://doi.org/10.3886/ICPSR03821.v1"
+tt2003,,country,,"tibble(orig=c(1:8) %>% as.character(), dest = c(""France"", ""Germany"", ""Italy"", ""Netherlands"", ""Poland"", ""Portugal"", ""United Kingdom"", ""United States""))",,2003,,,weight,icpsr,tt,ICPSR_03972,,,,"list(file = file_path, var_names = c(""country"", ""var024"", ""weight""), var_positions = c(1, 64, 447), var_widths = c(1, 1, 7))",,"Kennedy, Craig, La Balme, Natalie, Isernia, Pierangelo, and Everts, Philip. Transatlantic Trends Survey, 2003. Ann Arbor, MI: Inter-university Consortium for Political and Social Research [distributor], 2004-07-30. https://doi.org/10.3886/ICPSR03972.v1"
+tt2004,,var001,,,"c(""DEUTSCHLAND""= ""Germany"", ""ESPANA""=""Spain"", ""ITALIA""=""Italy"", ""NEDERLANDS""=""Netherlands"")",2004,,,var135,icpsr,tt,ICPSR_04243,,,,,,"Kennedy, Craig, La Balme, Natalie, Isernia, Pierangelo, Everts, Philip, and Eichenberg, Richard. Transatlantic Trends Survey, 2004. Inter-university Consortium for Political and Social Research [distributor], 2005-09-30. https://doi.org/10.3886/ICPSR04243.v1"
+tt2005,,var001,,"tibble(orig=c(3, 5, 6, 8, 10, 12, 15, 39, 41, 43, 55) %>% as.character(), dest = c(""Germany"", ""Spain"", ""France"", ""Italy"", ""Netherlands"", ""Portugal"", ""United Kingdom"", ""Poland"", ""Slovakia"", ""Turkey"", ""United States""))",,2005,,,var159,icpsr,tt,ICPSR_04605,,,,,,"Kennedy, Craig, La Balme, Natalie, Isernia, Pierangelo, Everts, Philip, and Eichenberg, Richard. Transatlantic Trends Survey, 2005. Inter-university Consortium for Political and Social Research [distributor], 2007-02-28. https://doi.org/10.3886/ICPSR04605.v1"
+tt2006,,var001,,,,2006,,,var102,icpsr,tt,ICPSR_20302,,,,,,"Isernia, Pierangelo, Kennedy, Craig, La Balme, Natalie, Everts, Philip, and Eichenberg, Richard. Transatlantic Trends Survey, 2006. Inter-university Consortium for Political and Social Research [distributor], 2008-01-07. https://doi.org/10.3886/ICPSR20302.v1"
+tt2007,,country,,,,2007,,,weights,icpsr,tt,ICPSR_28187,,,,,,"Kennedy, Craig, Glenn, John, La Balme, Natalie, Isernia, Pierangelo, Everts, Philip, and Eichenberg, Richard. Transatlantic Trends Survey, 2007. Inter-university Consortium for Political and Social Research [distributor], 2013-04-26. https://doi.org/10.3886/ICPSR28187.v1"
+tt2008,,country,,,,2008,,,wt_all,icpsr,tt,ICPSR_26501,,,,,,"Kennedy, Craig, Glenn, John, La Balme, Natalie, Isernia, Pierangelo, Everts, Philip, and Eichenberg, Richard. Transatlantic Trends Survey, 2008. Inter-university Consortium for Political and Social Research [distributor], 2011-07-07. https://doi.org/10.3886/ICPSR26501.v1"
+tt2009,,country,,,,2009,,,weight_3,icpsr,tt,ICPSR_28462,,,,,,"Kennedy, Craig, Nyiri, Zsolt, La Balme, Natalie, Isernia, Pierangelo, Everts, Philip, and Eichenberg, Richard. Transatlantic Trends Survey, 2009. Inter-university Consortium for Political and Social Research [distributor], 2011-07-01. https://doi.org/10.3886/ICPSR28462.v1"
+tt2010,,country,,,,2010,,,weight_2_ac,icpsr,tt,ICPSR_33021,,,,,,"Kennedy, Craig, Nyiri, Zsolt, Isernia, Pierangelo, Everts, Philip, and Eichenberg, Richard. Transatlantic Trends Survey, 2010. Inter-university Consortium for Political and Social Research [distributor], 2012-05-11. https://doi.org/10.3886/ICPSR33021.v1"
+tt2011,,country,,,,2011,,,weight_3_ac,icpsr,tt,ICPSR_34422,,,,,,"Kennedy, Craig, Nyiri, Zsolt, Isernia, Pierangelo, Everts, Philip, and Eichenberg, Richard. Transatlantic Trends Survey, 2011. Inter-university Consortium for Political and Social Research [distributor], 2012-12-10. https://doi.org/10.3886/ICPSR34422.v1"
+tt2012,,country,,,,2012,,,weight_3_ac,icpsr,tt,ICPSR_34715,,,,,,"Everts, Philip, Kennedy, Craig, Isernia, Pierangelo, Nyiri, Zsolt, and Eichenberg, Richard. Transatlantic Trends Survey, 2012. Inter-university Consortium for Political and Social Research [distributor], 2013-08-07. https://doi.org/10.3886/ICPSR34715.v1"
+tt2013,,country,,,,2013,,,weight_4_ac,icpsr,tt,ICPSR_34973,,,,,,"Stelzenmueller, Constanze, Eichenberg, Richard, Kennedy, Craig, and Isernia, Pierangelo. Transatlantic Trends Survey, 2013. Inter-university Consortium for Political and Social Research [distributor], 2014-04-02. https://doi.org/10.3886/ICPSR34973.v1"
+tt2014,,country,,,,2014,,,weight_3_ac,icpsr,tt,ICPSR_36138,,,,,,"Stelzenmueller, Constanze, Isernia, Pierangelo, and Eichenberg, Richard. Transatlantic Trends Survey, 2014. Inter-university Consortium for Political and Social Research [distributor], 2015-07-24. https://doi.org/10.3886/ICPSR36138.v1"
 twscs1990_pol,,Taiwan,,,,1990,,,,misc,twscs,twscs1990_pol,,,https://www2.ios.sinica.edu.tw/sc/en/datafileE/tscs901.pdf,,https://www2.ios.sinica.edu.tw/sc/en/scDownload3.php,
 twscs1992_pol,,Taiwan,,,,1992,,,,misc,twscs,twscs1992_pol,,,https://www2.ios.sinica.edu.tw/sc/en/datafileE/tscs922.pdf,,https://www2.ios.sinica.edu.tw/sc/en/scDownload3.php,
 twscs1994_val,,Taiwan,,,,1994,,,,misc,twscs,twscs1994_val,,,https://www2.ios.sinica.edu.tw/sc/en/datafileE/tscs941.pdf,,https://www2.ios.sinica.edu.tw/sc/en/scDownload3.php,
@@ -1506,7 +1507,7 @@ vpcpce_ukrainianpublic,,Ukraine,,,,1993,,,macwt,ukds,vpcpce,UKDA-4129-stata6,vpc
 ypccc_combo,,year,,"tibble(orig = c(""2008"", as.character(2010:2023)), dest = ""United States"")",,,,"tibble(orig = c(""2008"", as.character(2010:2023)), year = c(""2008"", as.character(2010:2023)))",weight_aggregate,misc,ypccc,ypccc_combo,,https://osf.io/download/y3edj/,https://osf.io/download/kjx3e/,,https://osf.io/jw79p/,Yale Program on Climate Change Communication (YPCCC) & George Mason University Center for Climate Change Communication (Mason 4C) (2024). Climate Change in the American Mind: National survey data on public opinion (2008-2023) [Data file and codebook]. doi: 10.17605/OSF.IO/JW79P 
 wellcome2018,,wp5,,,,,year_calendar,,wgt,ukds,wellcome,UKDA-8466-stata,,,,,,
 wrp2019,,countrynew,,,,2019,,,wgt,misc,wrp,wrp2019,,https://storage.googleapis.com/wrp_shares/site_live/23_wrp.zip,,,https://wrp.lrfoundation.org.uk/world-risk-poll-data,
-wrp19_21,,country,,,,,year,,wgt,misc,wrp,wrp19_21,,https://storage.googleapis.com/wrp_shares/site_live/23_wrp.zip,,,https://wrp.lrfoundation.org.uk/world-risk-poll-data,
+wrp19_21,,country,,,,,year,,wgt,misc,wrp,wrp19_21,,https://storage.googleapis.com/wrp_shares/site_live/23_wrp.zip,,,https://wrp.lrfoundation.org.uk/world-risk-poll-data,Lloyd’s Register Foundation. 2024. World Risk Poll Trended Dataset 2019-2021. https://github.com/lrfoundation/world_risk_poll_data/releases/tag/2021
 wrp2023,,country_iso3,iso3c,,,2023,,,wgt,misc,wrp,wrp2023,,https://storage.googleapis.com/wrp_shares/site_live/23_wrp.zip,,,https://wrp.lrfoundation.org.uk/world-risk-poll-data,
 wvs_combo,s025,s003,,,"c(""Northern Ireland""=""Northern Ireland"", ""SrpSka Republic""=""SrpSka Republic"")",,s020,,s017,misc,wvs,wvs_combo,,,,,,"Inglehart, R., C. Haerpfer, A. Moreno, C. Welzel, K. Kizilova, J. Diez-Medrano, M. Lagos, P. Norris, E. Ponarin & B. Puranen (eds.). 2022. World Values Survey: All Rounds - Country-Pooled Datafile. Madrid, Spain & Vienna, Austria: JD Systems Institute & WVSA Secretariat. Dataset Version 3.0.0. doi:10.14281/18241.17"
 wvs4_swe,,s025,,,,1999,,,s018,misc,wvs,wvs4_swe,,,,,,
